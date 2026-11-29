@@ -4,7 +4,7 @@ import SkillsCard from "./SkillsCard";
 export default function Skills() {
   return (
     <section id="skills" className="skills-section">
-      <h2>Skills</h2>
+      <h3>Skills</h3>
       <div className="skills-list">
         {skillsData.map((skill, index) => (
           <SkillsCard
