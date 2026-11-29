@@ -226,6 +226,7 @@ p {
   overflow: hidden;
   border-radius: 10px;
   margin-block: 3rem;
+  background-image: url(../src/assets/images/DAGIMBlack.jpg);
   border: 3px solid transparent;
 }
 .second-viewport .about-img-section:hover {
