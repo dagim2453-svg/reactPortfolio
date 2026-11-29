@@ -1,5 +1,5 @@
 // src/data/portfolioData.js
-
+import roomImg from "./assets/images/room-img.jpg"
 export const projectsData = [
   {
     id: 1,
@@ -20,7 +20,7 @@ export const projectsData = [
     title: "Haile Resorts Static Web",
     description: "A simple webpage for Haile Resorts ",
     techStack: ["HTML", "CSS", "JS"],
-    imgSrc: "images/room-img.jpg",
+    imgSrc: roomImg,
   },
 ];
 
