@@ -4,9 +4,8 @@ export default function About() {
       <h2>About Me</h2>
       <div className="about-contents">
         <div className="about-img-section">
-         <!-- <img id="about" src="./src/assets/images/DAGIMBlack.jpg" alt="" />  --> 
         </div>
-        <div className="about-description">
+        <div id="about" className="about-description">
           <p>
             I'm Dagim Mathewos,a 3rd year software engineering student at
             ArbaMinch university and a Junior Frontend developer. I'm very
