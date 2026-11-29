@@ -4,7 +4,7 @@ import ProjectsCard from "./ProjectsCard";
 export default function Projects() {
   return (
     <section id="projects" className="projects-section">
-      <h2>Projects</h2>
+      <h3>Projects</h3>
       <div className="project-list">
         {projectsData.map((project) => (
           <ProjectsCard
