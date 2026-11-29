@@ -8,7 +8,7 @@ export default function About() {
         </div>
         <div className="about-description">
           <p>
-            My name is Dagim Mathewos,a 3rd year software engineering student at
+            I'm Dagim Mathewos,a 3rd year software engineering student at
             ArbaMinch university and a Junior Frontend developer. I'm very
             passionated and excited to write my own history in tech industry.
             Since the world is evolved into digitalization in every aspect, I
