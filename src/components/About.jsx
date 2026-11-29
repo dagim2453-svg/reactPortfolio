@@ -1,7 +1,7 @@
 export default function About() {
   return (
     <div className="second-viewport">
-      <h2>About Me</h2>
+      <h3>About Me</h3>
       <div className="about-contents">
         <div className="about-img-section">
         </div>
