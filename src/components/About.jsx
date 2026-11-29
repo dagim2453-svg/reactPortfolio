@@ -4,7 +4,7 @@ export default function About() {
       <h2>About Me</h2>
       <div className="about-contents">
         <div className="about-img-section">
-          <img id="about" src="../src/assets/images/DAGIMBlack.jpg" alt="" />
+          <img id="about" src="./src/assets/images/DAGIMBlack.jpg" alt="" />
         </div>
         <div className="about-description">
           <p>
