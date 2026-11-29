@@ -1,4 +1,4 @@
-import { skillsData } from "../data";
+import { skillsData } from "../data.js";
 import SkillsCard from "./SkillsCard";
 
 export default function Skills() {
