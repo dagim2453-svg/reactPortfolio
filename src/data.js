@@ -2,7 +2,7 @@
 
 import htmlCssImg from "./assets/images/HTMLCSS.jpg"
 import reactImg from "./assets/images/REACT.jpg"
-import webpackViteImg from "./assets/images/vite-vs-ebpack.png"
+import webpackViteImg from "./assets/images/vite-vs-webpack.png"
 import gitGithub from "./assets/images/gitGithub.webp"
 import vsImg from "./assets/images/VS.jpg"
 
